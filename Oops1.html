@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OOPS in JS</title>
+</head>
+<body>
+    <script>
+        //Declare Class
+        class Employee{
+            //Encapsulation - declare private variables using #
+            #id;
+            #name;
+            #salary;
+
+            //Constructor - Initialize Object properties
+            constructor(id,name,salary){
+                this.id=id;
+                this.name=name;
+                this.salary=salary;
+            }
+            //Define Methods
+            displayDetails(){
+                document.write("<br> ******************** ");
+                document.write("<br>Employee ID      :"+this.id);
+                document.write("<br>Emplopyee Name   :"+this.name);
+                this.salary = this.salary+(this.salary*.10);
+                document.write("<br>Employee Salary   :"+this.salary);
+            }
+        }
+
+        //Defining Objects
+        var e1 = new Employee(101,"Nandhusha",5000);//Invokes Constructor
+        var e2 = new Employee(102,"Ajay",6000);//Invokes Constructor
+        var e3 = new Employee(103,"Jafeer",7000);//Invokes Constructor
+
+        //Invoke Methods of class
+        e1.displayDetails();
+        e2.displayDetails();
+        e3.displayDetails();
+    </script>
+</body>
+</html>
